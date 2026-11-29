@@ -48,7 +48,7 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Conductible:**
 
-**Flammable:** When a fire injury is inflicted on this armour while you are wearing it, you must make a Dexterity save against a DC equal to 10 + 10 per fire injury. On failure, the armour catches fire and will continue to burn
+**Flammable:** When a fire injury is inflicted on this armour while you are wearing it, you must make a Dexterity save against a DC equal to 10 + 10 per fire injury. On failure, the armour catches fire and will continue to take one fire injury at the start of your turn every round after. 
 
 **Flexible:**
 
