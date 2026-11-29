@@ -48,11 +48,11 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Conductible:**
 
-**Flammable:**
+**Flammable:** 
 
 **Flexible:**
 
-**Indomitable:**
+**Indomitable:** This armour reduces the number of injuries you receive by its rank, unless the weapon inflicting them is made of the same material.
 
 **Magnetic:**
 
