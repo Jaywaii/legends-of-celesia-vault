@@ -46,9 +46,9 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Brittle:** This armour receives addtional injuries equal to its rank when a successful sunder attack that deals bludgeoning damage.
 
-**Conductible:**
+**Conductible:** 
 
-**Flammable:** When a fire injury is inflicted on this armour while you are wearing it, you must make a Dexterity save against a DC equal to 10 + 10 per fire injury. On failure, the armour catches fire and will continue to take one fire injury at the start of your turn every round after. 
+**Flammable:** When a fire injury is inflicted on this armour while you are wearing it, you must make a Dexterity save against a DC equal to 10 + 10 per fire injury. On failure, the armour catches fire and will continue to take one fire injury at the start of your turn every round after. The fire can be put out by dousing it in water, receiving a cold injury, or by spending a standard provoke action. An unworn armour automatically fails its save.
 
 **Flexible:**
 
