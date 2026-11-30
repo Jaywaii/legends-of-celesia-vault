@@ -1,5 +1,5 @@
 # Properties
-[[Conductible (Property)|conductible]] 1
+[[Conductive (Property)|conductible]] 1
 [[Magnetic|magnetic]]
 
 # Armours

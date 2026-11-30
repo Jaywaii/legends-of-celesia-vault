@@ -26,19 +26,19 @@ You can design your armour by spending build points (BP) on it. There is no limi
 
 Select the primary material that makes up your armour. Each material type affects your armour's weight and BP cost, and may add special properties.
 
-| Material   | Weight per +1 bonus | Cost Modification | Additional Properties                  |
-| ---------- | ------------------- | ----------------- | -------------------------------------- |
-| Adamantine | +1 lb.              | x100 gp cost      | conductible 1, indomitable 2, magnetic |
-| Bone       | +12 lbs.            | x2/5 gp cost      | amphibious, brittle 1                  |
-| Bronze     | +10 lbs.            | x3/4 gp cost      | meltable 1                             |
-| Cloth      | +6 lbs.             | x1/4 gp cost      | flammable 2                            |
-| Cold Iron  | +15 lbs.            |                   | conductible 1, magnetic, mysticbane    |
-| Coral      | +15 lbs.            | x1/5 gp cost      | amphibious, brittle 2                  |
-| Iron       | +15 lbs.            | x1/2 gp cost      | conductible 1, magnetic                |
-| Leather    | +7 lbs.             | x1/2 gp cost      | —                                      |
-| Mythrym    | +1/2 lb.            | x25 gp cost       | conductible 1, flexible, magnetic      |
-| Steel      | +5 lbs.             | —                 | conductible 1, magnetic                |
-| Wood       | +11 lbs.            | x1/4 gp cost      | flammable 1                            |
+| Material   | Weight per +1 bonus | Cost Modification | Additional Properties                 |
+| ---------- | ------------------- | ----------------- | ------------------------------------- |
+| Adamantine | +1 lb.              | x100 gp cost      | conductive 1, indomitable 2, magnetic |
+| Bone       | +12 lbs.            | x2/5 gp cost      | amphibious, brittle 1                 |
+| Bronze     | +10 lbs.            | x3/4 gp cost      | meltable 1                            |
+| Cloth      | +6 lbs.             | x1/4 gp cost      | flammable 2                           |
+| Cold Iron  | +15 lbs.            |                   | conductive 1, magnetic, mysticbane    |
+| Coral      | +15 lbs.            | x1/5 gp cost      | amphibious, brittle 2                 |
+| Iron       | +15 lbs.            | x1/2 gp cost      | conductive 1, magnetic                |
+| Leather    | +7 lbs.             | x1/2 gp cost      | —                                     |
+| Mythrym    | +1/2 lb.            | x25 gp cost       | conductive 1, flexible, magnetic      |
+| Steel      | +5 lbs.             | —                 | conductive 1, magnetic                |
+| Wood       | +11 lbs.            | x1/4 gp cost      | flammable 1                           |
 
 ### Material Properties
 
@@ -46,7 +46,7 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Brittle:** This armour receives additional injuries equal to its rank when a successful sunder attack that deals bludgeoning damage.
 
-**Conductible:** This armour conducts electricity through your body when you receive electric injuries.
+**Conductive:** This armour conducts electricity through your body when you receive electric injuries.
 
 **Flammable:** This armour has a chance to catch fire and continue burning when you receive fire injuries. If the source of the fire injuries is from an attack, you must make a Dexterity save against a DC 10 + 10 per fire injury to avoid catching fire. If the source is from an effect that allows you a Dexterity save to halve or negate incoming fire injuries, a success also prevents the armour from catching fire. On failure, the armour catches fire, and at the start of your turn every round, it will take a number of fire injuries equal to its flammable rank, and you also receive the same number of fire injuries, spread equally across body parts of your choice. The fire can be put out by dousing it in water, receiving a cold injury, or by spending a standard provoke action. An unworn armour does not get a save.
 
