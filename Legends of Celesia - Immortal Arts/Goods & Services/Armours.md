@@ -46,13 +46,13 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Brittle:** This armour receives additional injuries equal to its rank when a successful sunder attack that deals bludgeoning damage.
 
-**Conductive:** This armour conducts electricity through your body when you receive electric injuries.
+**Conductive:** This armour conducts electricity through your body when you receive electric injuries. While wearing this armour, you take a number of hindrances equal to its conductive rank on saves against effects that deal electric injuries. Additionally, when you receive electric injuries, a number of additional body parts equal to the conductive rank take one electric injury.
 
-**Flammable:** This armour has a chance to catch fire and continue burning when you receive fire injuries. If the source of the fire injuries is from an attack, you must make a Dexterity save against a DC 10 + 10 per fire injury to avoid catching fire. If the source is from an effect that allows you a Dexterity save to halve or negate incoming fire injuries, a success also prevents the armour from catching fire. On failure, the armour catches fire, and at the start of your turn every round, it will take a number of fire injuries equal to its flammable rank, and you also receive the same number of fire injuries, spread equally across body parts of your choice. The fire can be put out by dousing it in water, receiving a cold injury, or by spending a standard provoke action. An unworn armour does not get a save.
+**Flammable:** This armour has a chance to catch fire and continue burning when you receive fire injuries. If the source of the fire injuries is from an attack, you must make a Dexterity save against a DC 10 + 10 times its flammable rank to avoid catching fire. If the source is from an effect that allows you a Dexterity save to halve or negate incoming fire injuries, a success also prevents the armour from catching fire. On failure, the armour catches fire, and at the start of your turn every round, it will take a number of fire injuries equal to its flammable rank, and you also receive the same number of fire injuries, spread equally across body parts of your choice. The fire can be put out by dousing it in water, receiving a cold injury, or by spending a standard provoke action. An unworn armour does not get a save.
 
 **Flexible:**
 
-**Indomitable:** This armour reduces the number of injuries you receive by its rank, unless the weapon inflicting them is made of the same material.
+**Indomitable:** This armour reduces the number of injuries you receive by its indomitable rank, unless the weapon inflicting them is made of the same material.
 
 **Magnetic:**
 

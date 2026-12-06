@@ -3,7 +3,7 @@
 **Description:**
 
 **Origin:**
-- **5051 5A:** Sinnara was born as the youngest daughter to Matriarch Ilvryssea of House Lysenthiir in the Deep Hollows dark elf city of Belzorathyr (under Valendar).
+- **5051 5A:** Sinnara was born as the youngest daughter to Matriarch [[Ilvryssea]] of House Lysenthiir in the Deep Hollows dark elf city of Belzorathyr (under Valendar).
 - Sinnara became closest to her brother [[Feydarrin Lysenthiir|Feydarrin]], for both his sense of humor and his dedication to mastering his fighting skills. Feydarrin treated Sinnara as his favorite sibling in return.
 - While Sinnara had no qualms at killing innocent lives with her own hands, she found no enjoyment in inflicting pain just for the sake of it, unlike the rest of her family who practiced torture as a pasttime. Sinnara's lack of sadistic tendencies made her the disappointment of the family, especially to her mother and older sisters. They viewed her as weak-willed. The only exception was Feydarrin. Feydarrin could be just as sadistic as the rest of the family (he particularly enjoyed toying with his opponents by making them die from a thousand cuts instead of a clean strike), he at least respected Sinnara's preferences, and encouraged her to live as she felt she should.
 	- Has no qualms with ending lives, even if they are innocent and undeserving, so long as their deaths advance her goals.
