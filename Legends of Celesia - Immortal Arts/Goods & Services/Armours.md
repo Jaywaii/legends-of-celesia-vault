@@ -54,7 +54,7 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Magnetic:** This armour is subject to magnetic effects. While wearing this armour, you take a number of hindrances equal to its magnetic rank on saves against magnetic effects.
 
-**Meltable:**
+**Meltable:** This armor 
 
 ## 2) Customizations
 
