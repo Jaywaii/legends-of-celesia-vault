@@ -52,7 +52,7 @@ Select the primary material that makes up your armour. Each material type affect
 
 **Indomitable:** This armour reduces the number of injuries you receive by its indomitable rank, unless the weapon inflicting them is made of the same material.
 
-**Magnetic:** 
+**Magnetic:** This armour is subject to magnetic effects. While wearing this armour, you take a number of hindrances equal to its magnetic rank on saves against magnetic effects.
 
 **Meltable:**
 
