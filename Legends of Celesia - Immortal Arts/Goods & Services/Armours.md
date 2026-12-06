@@ -24,9 +24,9 @@ You can design your armour by spending build points (BP) on it. There is no limi
 
 ## 1) Armour Material
 
-Select the primary material that makes up your armour. Each material type affects your armour's weight and BP cost, and may add special properties.
+Select the primary material that makes up your armour. Each material type affects your armour's weight and BP cost, and may add other properties.
 
-| Material   | Weight per +1 bonus | Cost Modification | Additional Properties                 |
+| Material   | Weight per +1 bonus | Cost Modification | Material Properties                   |
 | ---------- | ------------------- | ----------------- | ------------------------------------- |
 | Adamantine | +1 lb.              | x100 gp cost      | conductive 1, indomitable 2, magnetic |
 | Bone       | +12 lbs.            | x2/5 gp cost      | amphibious, brittle 1                 |
