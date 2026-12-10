@@ -4,7 +4,7 @@ category: "[[Goods & Services]]"
 
 # Wearing Armours
 
-A full suit of armor includes a closed head  provides protection to all body parts.
+A full suit of armor includes a closed-face helm, gorget, breastplate, greaves, and armguards. It provides protection the head (ears, eyes, mouth, nose), the body (.
 
 # Armour Basics
 
