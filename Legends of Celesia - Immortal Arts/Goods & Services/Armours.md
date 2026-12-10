@@ -2,7 +2,9 @@
 category: "[[Goods & Services]]"
 ---
 
-# Armours
+# Wearing Armours
+
+A full suit of armor includes a closed head  provides protection to all body parts.
 
 # Armour Basics
 
