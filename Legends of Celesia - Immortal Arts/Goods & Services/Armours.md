@@ -10,7 +10,7 @@ A full suit of armor includes a closed-face helm, gorget, breastplate, greaves, 
 
 **Armour Bonus:** Armours have an armour bonus and is added to your DV when worn. You can only wear one set of armour. Your armour's bonus begins at +0.
 
-**Armour Check Penalty (ACP):** Wearing an armour inflicts a penalty known as an Armour Check Penalty to Strength- and Dexterity-based attribute checks, saving throws, and skill checks. ACP also reduces your defence modifier if it is a positive bonus, but cannot reduce it to below +0. If your defence modifier is negative, ACP has no affect on it. Your Strength bonus (if any) can reduce the ACP of the armour you are wearing, to a minimum of 0. A Strength penalty has no affect on ACP. Wearing armour with the **broken** condition applies its ACP to your attack rolls, concentration checks, and initiative check. Your armour's starting ACP is equal to its armour bonus.
+**Armour Check Penalty (ACP):** Wearing an armour inflicts a penalty known as an Armour Check Penalty to Strength- and Dexterity-based attribute checks, saving throws, and skill checks, as well as to your Perception checks. ACP also reduces your defence modifier if it is a positive bonus, but cannot reduce it to below +0. If your defence modifier is negative, ACP has no affect on it. Your Strength bonus (if any) can reduce the ACP of the armour you are wearing, to a minimum of 0. A Strength penalty has no affect on ACP. Wearing armour with the **broken** condition applies its ACP to your attack rolls, concentration checks, and initiative check. Your armour's starting ACP is equal to its armour bonus.
 
 **Defence Value (DV):** An armour's DV is used when it is targeted by the sunder maneuver. Your armour's starting DV is equal to its armour bonus.
 
