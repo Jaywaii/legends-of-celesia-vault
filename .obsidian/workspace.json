@@ -8,31 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "58bb7e30235b34f5",
+            "id": "0a2d057aabeec41b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mavericks/Characters/Sinnara Lysenthiir.md",
+                "file": "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 362.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sinnara Lysenthiir"
-            }
-          },
-          {
-            "id": "4dfc623033c82ec2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Steel.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Steel"
+              "title": "KM-R 362"
             }
           },
           {
@@ -47,34 +33,6 @@
               },
               "icon": "lucide-file",
               "title": "Armours"
-            }
-          },
-          {
-            "id": "cb151df1d0022de1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 360.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KM-R 360"
-            }
-          },
-          {
-            "id": "0a2d057aabeec41b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 361.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "KM-R 361"
             }
           },
           {
@@ -203,8 +161,7 @@
               "title": "Elyssria"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -345,7 +302,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 361.md",
+                "file": "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 362.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -392,10 +349,13 @@
   },
   "active": "0a2d057aabeec41b",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 360.md",
-    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 361.md",
-    "Legends of Celesia - Immortal Arts/Goods & Services/Armours.md",
+    "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 361 - GM.md",
     "Legends of Celesia - Immortal Arts/Combat/Combat.md",
+    "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 362 - GM.md",
+    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 362.md",
+    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 361.md",
+    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 360.md",
+    "Legends of Celesia - Immortal Arts/Goods & Services/Armours.md",
     "Ilvryssea.md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Steel.md",
     "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn - GM.md",
@@ -412,14 +372,11 @@
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials",
     "Campaigns/Kingmaker - Reborn/NPCs/Amonkhaten II.md",
     "House Rules/Weapons (article).md",
-    "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 361 - GM.md",
     "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 360 - GM.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 359.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 358.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 1.md",
     "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 359 - GM.md",
-    "Deities/The Exalted Tyrant.md",
-    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 67.md",
     "Mavericks/sede7YrsH",
     "Mavericks/Characters/sedAXPBml",
     "Mavericks/seddw8bfS",
