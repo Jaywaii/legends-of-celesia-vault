@@ -11,7 +11,7 @@ You purchase and equip armour in pieces to protect specific body parts.
 
 An **armguard** protects one arm.
 
-A **leg harness** protects one leg.
+A **legharness** protects one leg.
 
 # Armour Basics
 
