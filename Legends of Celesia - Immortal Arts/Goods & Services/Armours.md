@@ -6,6 +6,13 @@ category: "[[Goods & Services]]"
 
 A full suit of armor includes a closed-face helm, gorget, breastplate, greaves, and armguards. It provides protection the head (ears, eyes, mouth, neck, nose), the body (heart, lungs, stomach), and extremities (arms, legs). Other body parts do not benefit from the armour's protection unless the armour has been customized for them.
 
+## Armour Pieces
+You purchase and equip armour in pieces to protect specific body parts.
+
+An **armguard** protects one arm.
+
+A **leg harness** protects one leg.
+
 # Armour Basics
 
 **Armour Bonus:** Armours have an armour bonus and is added to your DV when worn. You can only wear one set of armour. Your armour's bonus begins at +0.
