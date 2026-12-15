@@ -78,7 +78,7 @@ Increase the armour's weight by 1 lb.
 Increase the armour's ACP by 1.
 **Special** You can take apply drawback multiple times. Its effects stack.
 ## 4) Armour Size
-Determine the creature size your armour is designed for. Halve the cost and weight for each size smaller than medium, and double the cost and weight for each size larger. You are considered.
+Determine the creature size your armour is designed for. Halve the cost and weight for each size smaller than medium, and double the cost and weight for each size larger. You are considered to be non-proficient with armours not designed for your size..
 # Sample Armours
 
 | Armour | Armour Bonus | Cost | Customizations | Drawbacks | Material | ACP | Weight | Description |
