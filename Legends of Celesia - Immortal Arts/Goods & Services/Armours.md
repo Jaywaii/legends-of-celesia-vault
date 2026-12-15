@@ -2,7 +2,7 @@
 category: "[[Goods & Services]]"
 ---
 # Wearing Armour
-Most armours found and sold in shops are designed to be worn by primanoids with a head, body, a pair of arms, and a pair of legs. Primanoids with additional body parts, such as extra arms, legs, a tail, or horns, are considered to be non-proficient with most armours (see **Armour Proficiency** below). Those peoples will need customized armours.
+Most armours found and sold in shops are designed to be worn by primanoids with a head, body, a pair of arms, and a pair of legs. Primanoids with additional body parts, such as extra arms, legs, a tail, or horns, are considered to be non-proficient with most armours (see **Armour Proficiency** below). Those peoples will need customized armours. In any other case, armours are designed so they can be easily adjusted to fit different lineages of the same size.
 
 **Donning an armour** takes 1 round per BP spent. This action provokes.
 
@@ -78,7 +78,7 @@ Increase the armour's weight by 1 lb.
 Increase the armour's ACP by 1.
 **Special** You can take apply drawback multiple times. Its effects stack.
 ## 4) Armour Size
-Determine the creature size your armour is designed for. Halve the cost and weight for each size smaller than medium, and double the cost and weight for each size larger. Wearing armour not of your size grants no armour bonus to DV, but you are still affected by its ACP.
+Determine the creature size your armour is designed for. Halve the cost and weight for each size smaller than medium, and double the cost and weight for each size larger. You are considered.
 # Sample Armours
 
 | Armour | Armour Bonus | Cost | Customizations | Drawbacks | Material | ACP | Weight | Description |
