@@ -58,7 +58,7 @@ Unless otherwise stated, a customization can be taken multiple times and its eff
 #### Easy-Fit
 The armour is considered to be 1 BP less when calculating the time needed to don it.
 #### Extra Coverage
-Select a body part not covered by the standard armor. The armour is now fitted to protect that body part.
+Select an exotic body part not covered by the standard armor. The armour is now fitted to protect that body part. Once all exotic body parts are covered, primanoids with those exotic body parts can become proficient with the armour as normal.
 #### Flexible
 Reduce the armour's ACP by 1.
 #### Lightweight
