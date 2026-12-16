@@ -57,6 +57,8 @@ Unless otherwise stated, a customization can be taken multiple times and its eff
 ### Standard Customizations (1 BP)
 #### Easy-Fit
 The armour is considered to be 1 BP less when calculating the time needed to don it.
+#### Extra Coverage
+Select a body part not covered by the standard armor. The armour is now fitted to protect that body part.
 #### Flexible
 Reduce the armour's ACP by 1.
 #### Lightweight
