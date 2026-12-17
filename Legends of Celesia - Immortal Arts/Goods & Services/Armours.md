@@ -2,7 +2,7 @@
 category: "[[Goods & Services]]"
 ---
 # Wearing Armour
-Most armours found and sold in shops are designed to be worn by primanoids with a head, body, a pair of arms, and a pair of legs. Primanoids with additional body parts, such as extra arms, legs, a tail, or horns, are considered to be untrained with most armours (see **Armour Proficiency** below). Those peoples will need customized armours. In any other case, armours are designed so they can be easily adjusted to fit different lineages of the same size.
+Common armours found and sold in shops are designed to be worn by primanoids with a head, body, a pair of arms, and a pair of legs. Armours are designed so they can be easily adjusted to fit different lineages of the same size as long as they have the same number of body parts.
 
 **Donning an armour** takes a number of rounds equal to its BP cost. This action provokes.
 
@@ -11,6 +11,10 @@ Most armours found and sold in shops are designed to be worn by primanoids with 
 Armour proficiency represents how accustom you are to wearing any armour and performing physically taxing activities. You begin with untrained proficiency in wearing armour, and you take a +1 hindrance on all checks affects by armour check penalty, even if your armour's ACP is at 0.
 
 At standard proficiency, you lose the hindrance from being untrained. At expert, your ACP is reduced by 1, by 2 at master, and by 3 at legendary, to a maximum of 0.
+
+Primanoids with exotic body parts, such as extra arms, legs, a tail, or horns, are considered to be untrained with common armours (see **Armour Proficiency** below). Those peoples will need armours with exotic coverage customization, and can only apply their armour proficiency rank once all of their armour covers all of their exotic body parts.
+
+You are considered to be untrained with your armour when it is not fitted for your size. 
 # Armour Basics
 **Armour Bonus:** Armours have an armour bonus and is added to your DV when worn. You can only wear one set of armour. Your armour's bonus begins at +0.
 
@@ -57,7 +61,7 @@ Unless otherwise stated, a customization can be taken multiple times and its eff
 ### Standard Customizations (1 BP)
 #### Easy-Fit
 The armour is considered to be 1 BP less when calculating the time needed to don it.
-#### Extra Coverage
+#### Exotic Coverage
 Select an exotic body part not covered by the standard armor. The armour is now fitted to protect that body part. Once all exotic body parts are covered, primanoids with those exotic body parts can become proficient with the armour as normal.
 #### Flexible
 Reduce the armour's ACP by 1.
