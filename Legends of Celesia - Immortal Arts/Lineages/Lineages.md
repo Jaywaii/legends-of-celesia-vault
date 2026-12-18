@@ -2,9 +2,6 @@
 category: "[[Legends of Celesia - Immortal Arts]]"
 type: "category"
 ---
-
-# Lineages
-
 Lineage is what type of creature you are. Each lineage is defined by a unique set of physical traits along with a general common physical appearance. A creature does not possess all of their lineage's traits, only a combination of a certain number of them, but anyone else would still easily recognize them as belonging to that lineage.
 
 You gain starting pool 10 Lineage Points (LP) to buy your lineage traits. Traits are tiered into standard, expert, master, and legendary traits.
@@ -36,7 +33,7 @@ For each trait taken in a lineage, you can take one of that lineage's drawback t
 
 ### Lineage Body Parts
 
-All PC lineages are assumed to be primanoids by default. All primanoids have the following body parts:
+All PC lineages are assumed to be primanoids by default. The following are the ***common*** body parts that all primanoids possess:
 
 - 2 arms
 - 2 ears
@@ -50,7 +47,7 @@ All PC lineages are assumed to be primanoids by default. All primanoids have the
 - 1 nose
 - 1 stomach
 
-Some lineages allow you to gain more body parts by purchasing them with LP, or remove body parts by taking drawbacks. Your GM may modify the default set of body parts for some or all lineages with additional costs, but bear in mind this may affect game balance.
+Some lineages allow you to gain more body parts by purchasing them with LP. Any additional body parts beyond the set of common primanoid body parts are categorized as ***exotic***. So a tail is an exotic body part, as well as a third arm or a second heart. There are also some drawbacks that remove body parts. Your GM may modify the default set of body parts for some or all lineages with additional costs, but bear in mind this may affect game balance.
 
 **Size:** Medium is considered to be the default size with a base speed of 30 ft., and sizes smaller and larger than medium change certain attributes. Some lineages are Small size. From your starting LP pool, if you spend 8 or more LP on traits from Small lineages, your default size is Small. If you spend 3 to 7 LP on traits from Small lineages, you may choose your size to be Small or Medium (this choice cannot be changed once made). When you are Small size (either by default or by choice), you gain the following effects:
 
