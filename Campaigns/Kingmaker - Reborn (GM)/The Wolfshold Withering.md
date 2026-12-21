@@ -675,7 +675,7 @@ Large undead
 # Battle of Promethea
 
 # Notes
-[[]]
+[[The Dead Night of Promethea]]
 
 - Vorakios conjures his death fog above Promethea, a growing swirl of black clouds. It rains down zombies, ejects banshees and blighted fey.
 - The Protean Guard manifested itself to defend the city and its people.
