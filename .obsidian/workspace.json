@@ -176,7 +176,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -318,7 +318,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+                "file": "Promethea's Night of the Dead.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -363,10 +363,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "97ed0a150678d32f",
+  "active": "842aebbd80c6c415",
   "lastOpenFiles": [
-    "Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+    "Promethea's Night of the Dead.md",
     "KM-R 363.md",
     "KM-R 363 - GM.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 362.md",
