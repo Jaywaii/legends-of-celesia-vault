@@ -672,11 +672,8 @@ Large undead
 - ***Slip Into Oblivion*:** This fairy magic was gifted to one of Myles' PCs as a reward for an important service. However, the characters can no longer remember what that service was, nor the fairy who gifted it to them. (3 acts to cast, costs 1 negative mythic or 2 negative lvls, another willing creature can take the negative, max targets equal to caster level).
 - To survive Vorakios' *Deathmist*, Myles' PCs and their companions were blessed with a portion of the *Pall of Shining Life* by the High Beacon (before her sacrifice) and Cassivan. This aura prevented the necromantic fog from controlling their minds and shielded them from being grabbed and torn by the undead limbs that emerged from the mist. However, in order to maintain this protective aura, Myles' PCs had to regularly sacrifice their power (i.e. levels) to fuel it over these many millenia.
 
-# Battle of Promethea
-
-# Notes
-[[The Dead Night of Promethea]]
-
+# Promethea's Night of the Dead
+[[Promethea's Night of the Dead]]
 - Vorakios conjures his death fog above Promethea, a growing swirl of black clouds. It rains down zombies, ejects banshees and blighted fey.
 - The Protean Guard manifested itself to defend the city and its people.
 - Arina and Rishoi arrive via the Doors from Viriquia and Valenlet respectively to rally the defences. Louis, Domenica, Rialla, Salden, Qu'tari, and Atilla all arrive as well.
