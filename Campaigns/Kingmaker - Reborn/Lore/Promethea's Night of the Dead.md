@@ -8,4 +8,4 @@ For it was not water that fell once the clouds covered all of Promethea. No, the
 
 All over Promethea, the same scene repeated itself. At first a trickle, then a downpour of rotting corpses. And not all were once human. Zombified centaurs crashed onto the streets, then rose up to charge down terrified bystanders. At one home, a couple narrowly escaped being crushed as a giant, rotting cyclops crashed through their ceiling. They held each other tightly and screamed as the one-eyed monster raised up from the rumble and reached out to grab them.
 
-The giant zombie never reached its prey, as another giant slammed down into, crushing it into mulch. This new giant did not incite fear into the couple, but awe and hope. Made of 
+The giant zombie never reached its prey, as another giant slammed down into, crushing it into mulch. This new giant did not incite fear into the couple, but awe and hope. Entirely made of psionic crystal, Promethea's Protean Guard had manifested from thin air all across the city to face the threat.
