@@ -224,7 +224,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "protean",
+                "query": "consul",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -248,7 +248,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -376,7 +377,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "842aebbd80c6c415",
+  "active": "97ee4bd8ba7be158",
   "lastOpenFiles": [
     "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
     "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
