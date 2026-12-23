@@ -210,7 +210,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "wolf",
+                "query": "protean",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -363,7 +363,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "842aebbd80c6c415",
+  "active": "97ee4bd8ba7be158",
   "lastOpenFiles": [
     "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Promethea's Night of the Dead.md",

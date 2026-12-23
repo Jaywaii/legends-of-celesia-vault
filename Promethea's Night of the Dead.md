@@ -5,3 +5,7 @@ The inhabitants of Promethea were aware that a great evil was threatening their 
 And because they slept, soundly and deep, few noticed the dark clouds coalescing above them in the night sky. It was the first flash of lightning, followed by low rumbling of thunder that drew the few still awake to gaze upward. Despite the darkness of night, they still immediately caught the unnaturalness of this weather phenomenon. No natural storm had clouds swirl together in a circle, and visibly grow larger and larger. No natural storm rained as this one.
 
 For it was not water that fell once the clouds covered all of Promethea. No, the true horror revealed itself with the first wet splat on the empty street. A rotted corpse laid there in a broken heap. A witness' gasp of shock was then followed by a cry of terror as said corpse twitched back to life, and began crawling towards them, moaning for living flesh.
+
+All over Promethea, the same scene repeated itself. At first a trickle, then a downpour of rotting corpses. And not all were once human. Zombified centaurs crashed onto the streets, then rose up to charge down terrified bystanders. At one home, a couple narrowly escaped being crushed as a giant, rotting cyclops crashed through their ceiling. They held each other tightly and screamed as the one-eyed monster raised up from the rumble and reached out to grab them.
+
+The giant zombie never reached its prey, as another giant slammed down into, crushing it into mulch. This new giant did not incite fear into the couple, but awe and hope. Made of 
