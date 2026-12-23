@@ -1,4 +1,7 @@
-Asmolan 25th, 114 6A
+*Asmolan 25th, 114 6A*
 
 The inhabitants of Promethea were aware that a great evil was threatening their nation. but thus far, they felt removed and safe enough from it to be able to sleep this night. Refugees from Arbor's Rest who fled to Promethea spoke of the waves of the undead bearing down upon them, but also of how their leaders, the Evergreen Company, stood in their way alone to shatter their advance. The people could sleep, content that their leaders will protect them.
 
+And because they slept, soundly and deep, few noticed the dark clouds coalescing above them in the night sky. It was the first flash of lightning, followed by low rumbling of thunder that drew the few still awake to gaze upward. Despite the darkness of night, they still immediately caught the unnaturalness of this weather phenomenon. No natural storm had clouds swirl together in a circle, and visibly grow larger and larger. No natural storm rained as this one.
+
+For it was not water that fell once the clouds covered all of Promethea. No, the true horror revealed itself with the first wet splat on the empty street. A rotted corpse laid there in a broken heap. A witness' gasp of shock was then followed by a cry of terror as said corpse twitched back to life, and began crawling towards them, moaning for living flesh.
