@@ -31,6 +31,16 @@ Former:
 - **Attila Rakirsson:** "Huntmaster of Ulfeddin"
 - **Orin:**
 
+Arina - Consul  
+Rishoi - Aedile  
+Davona - Praetor  
+Tabrir - Legatus  
+Skye - Haruspex  
+Jupus - Quaestor  
+Argus - Tribune  
+Osla - Pontifex  
+Tim - Frumentarius  
+Becca - Explorator
 ## Evergreen Plains (Prateria)
 
 - **Bekka Knifeblade (CN female half-orc ranger 6)**

@@ -248,8 +248,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -377,10 +376,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "97ee4bd8ba7be158",
+  "active": "842aebbd80c6c415",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
+    "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
     "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 121 - GM.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
     "Campaigns/Kingmaker - Reborn/Lore",
     "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
@@ -404,8 +405,6 @@
     "Mavericks/Characters/Sinnara Lysenthiir.md",
     "Maps/Viridian Marches.md",
     "Maps/Map of Celesia.md",
-    "Manuscripts/Manuscript.md",
-    "Manuscripts/Kingmaker - Reborn (Manuscript).md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials",
     "Mavericks/sede7YrsH",
