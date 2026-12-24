@@ -14,5 +14,9 @@ But they were only a hundred. Meanwhile, the ancient lich from across the land p
 
 That said, this was a situation that Acteon, Captain of Promethea's Guard, never imagined he would find himself at the center of. This was a far cry from his banditry days serving as the lieutenant of the Stag Lord. At the first sound of the unnatural thunder, the man was at his window witnessing the horror that was befalling them.
 
-"What in the fucking hells is that?" 
+"What in the fucking hells is that?" Bekka whispered at his side. So stunned by the sight of falling zombies, Acteon did not even notice his former bandit companion join him at the window, having left the bed they were just sharing. He turned to her.
+
+"Gear up, and assemble the men."
+
+The urokhan woman
 
