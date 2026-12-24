@@ -18,5 +18,7 @@ That said, this was a situation that Acteon, Captain of Promethea's Guard, never
 
 "Gear up, and assemble the men."
 
-The urokhan woman
+The urokhan woman immediately became serious, and nodded. Once, she would have made a flippant quip, but the recent years of rewarding responsibilities under Praetor Davona have built up a more dutiful side of one, one she never thought existed.
+
+Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to the 
 
