@@ -10,5 +10,7 @@ All over Promethea, the same scene repeated itself. At first a trickle, then a d
 
 The giant zombie never reached its prey, as another giant slammed down into, crushing it into mulch. This new giant did not incite fear into the couple, but awe and hope. Made entirely of psionic crystal, drawing upon the power of Prateria's' Tribune Argus, Promethea's Protean Guard had manifested from thin air all across the city to face the threat. A hundred crystal sentinels began smashing and crushing the undead that poured from the sky. 
 
-But they were only a hundred. Meanwhile, the ancient lich from across the land poured all his power send over ten times more of his undead horde. And zombies were not his only minions. Blighted fey conjured from the Fairy Grave began emerging from the clouds above, cloaked in fairy 
+But they were only a hundred. Meanwhile, the ancient lich from across the land poured all his power send over ten times more of his undead horde. Though each Protean Sentinel destroyed zombie after zombie, each felled were replaced by two others. The rain of the dead simply poured down on and on. Thankfully, Promethea had other defenders to rely on.
+
+That said, this was a situation that Acteon, Captain of Promethea's Guard, never imagined he would find himself at the center of. This was a far cry from his banditry days serving as the lieutenant of the Stag Lord.
 
