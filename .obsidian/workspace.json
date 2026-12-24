@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+                "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Promethea's Night of the Dead"
+              "title": "Notes on Locations & NPCs"
             }
           },
           {
@@ -373,7 +373,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+                "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -420,9 +420,9 @@
   },
   "active": "842aebbd80c6c415",
   "lastOpenFiles": [
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
-    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
     "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 121 - GM.md",
     "Campaigns/Kingmaker - Reborn/Lore",
