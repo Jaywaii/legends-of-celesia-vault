@@ -20,7 +20,8 @@ That said, this was a situation that Acteon, Captain of Promethea's Guard, never
 
 The urokhan woman immediately became serious, and nodded. Once, she would have made a flippant quip, but the recent years of rewarding responsibilities under Praetor Davona have built up a more dutiful side of one, one she never thought existed.
 
-Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to Office of the Guard within the Palatium Consulis. Fortunately, their quarters were within the capital palace. Unfortunately, with the Evergreen Company gone from the city, the command of its defences fell to him.
+Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to Office of the Guard within the Palatium Consulis. Fortunately, their quarters were within the capital palace. Unfortunately, with the Evergreen Company gone from the city, the command of its defences fell to him. 
 
-However, crossing the main courtyard, Acteon felt a surge of relief as a number of figures emerged from the 
+However, crossing the main courtyard, Acteon felt a surge of relief as a number of figures emerged from the pair Doorways to Destiny. From one of the Doorways came Aedile Rishoi and her team from Valenlet. From the other came Consul Arina and her entourage from Viriqia.
 
+Acteon rushed over to them. "My ladies! You have arrived just in time."
