@@ -20,5 +20,5 @@ That said, this was a situation that Acteon, Captain of Promethea's Guard, never
 
 The urokhan woman immediately became serious, and nodded. Once, she would have made a flippant quip, but the recent years of rewarding responsibilities under Praetor Davona have built up a more dutiful side of one, one she never thought existed.
 
-Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to the capital building, the Palatium Consulis.
+Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to Office of the Guard within the Palatium Consulis. Fortunately, their quarters were within the capital palace.
 

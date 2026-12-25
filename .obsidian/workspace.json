@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
+                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Notes on Locations & NPCs"
+              "title": "Promethea's Night of the Dead"
             }
           },
           {
@@ -373,7 +373,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
+                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -420,6 +420,7 @@
   },
   "active": "842aebbd80c6c415",
   "lastOpenFiles": [
+    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
     "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
@@ -446,7 +447,6 @@
     "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn (GM).md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties/Conductive (Property).md",
     "Mavericks/Characters/Sinnara Lysenthiir.md",
-    "Maps/Viridian Marches.md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials",
     "Mavericks/sede7YrsH",
