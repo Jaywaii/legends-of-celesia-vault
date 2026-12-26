@@ -43,3 +43,7 @@ Acteon turned around to see Bekka and Torro approaching him, with Dante trailing
 "We still have a job to do, you can go back to your whores after we're done," Acteon flatly told him.
 
 "Hey, you can impress them of your heroics tonight," Bekka smirked, then slapped his half-bare ass to get him to speed up. Torro next to her simply looked ready to bash some heads in.
+
+The rest of the Guard, at least those stationed at the palace, soon joined them. Acteon sent runners to the other Guard stations throughout the city to pass on their leaders' orders. Once they were assembled, Acteon led them out into the streets.
+
+And they immediately stopped at the sight before them. Even surly Dante had a look of horror on his face.
