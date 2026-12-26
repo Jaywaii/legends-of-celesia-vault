@@ -22,8 +22,12 @@ The urokhan woman immediately became serious, and nodded. Once, she would have m
 
 Both quickly donned their clothes and equipped their fighting gear, and split off into different directions. Bekka went to assemble the Guard, while Acteon headed to Office of the Guard within the Palatium Consulis. Fortunately, their quarters were within the capital palace. Unfortunately, with the Evergreen Company gone from the city, the command of its defences fell to him. 
 
-However, crossing the main courtyard, Acteon felt a surge of relief as a number of figures emerged from the pair Doorways to Destiny. From one of the Doorways came Aedile Rishoi and her team from Valenlet. From the other came Consul Arina and her entourage from Viriqia.
+However, crossing the main courtyard, Acteon felt a surge of relief as a number of figures emerged from the pair Doorways to Destiny. From one of the Doorways came Aedile Rishoi from Valenlet, and Consul Arina from Viriqia. Their companions Louis, Domenica, Rialla, Qu'tari, Salden, and Atilla followed them.
 
 Acteon rushed over to them. "My ladies! You have arrived just in time."
 
-"Acteon, good, we're aware of the situation. Have the Guard" Arina
+"Acteon, good, we're aware of the situation. Have the Guard focus on getting the civilians to fortified locations. We'll take care of the offensive," Arina commanded.
+
+"And we will join you, Consul Arina," a woman's voice interrupted Acteon before he could respond. From another Doorway came a centaur woman. Behind here was a hundred heavily armed centaurs.
+
+"Your aid will be most welcome, Lady Iolanthe," Arina said. 
