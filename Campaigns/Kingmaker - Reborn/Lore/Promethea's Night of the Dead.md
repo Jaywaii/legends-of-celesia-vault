@@ -34,4 +34,4 @@ Acteon rushed over to them. "My ladies! You have arrived just in time."
 
 "All in repayment for the aid you gave us," Iolanthe replied. In her tongue, she commanded her company to run down those zombies in the streets.
 
-Arina then leaped high in the sky and over the palace's walls, while Rishoi turned into bright light that streaked out. Their retinue followed in less 
+Arina then leaped high in the sky and over the palace's walls, while Rishoi turned into bright light that streaked out. Their retinue followed in less flashy, but no less awe-inspiring, displays of phenomenal powers to Acteon.
