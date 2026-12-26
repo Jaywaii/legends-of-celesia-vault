@@ -25,3 +25,5 @@ Both quickly donned their clothes and equipped their fighting gear, and split of
 However, crossing the main courtyard, Acteon felt a surge of relief as a number of figures emerged from the pair Doorways to Destiny. From one of the Doorways came Aedile Rishoi and her team from Valenlet. From the other came Consul Arina and her entourage from Viriqia.
 
 Acteon rushed over to them. "My ladies! You have arrived just in time."
+
+"Acteon, good, we're aware of the situation. Have the Guard" Arina
