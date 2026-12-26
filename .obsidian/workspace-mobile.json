@@ -11,14 +11,10 @@
             "id": "5670e98f41140955",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "The Wolfshold Withering"
+              "title": "New tab"
             }
           }
         ]
@@ -174,6 +170,19 @@
   },
   "active": "5670e98f41140955",
   "lastOpenFiles": [
+    "Campaigns/Kingmaker - Reborn/Lore/The Rughir and Ulfeddin.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Nine Tail Coven.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Monster Hunting Association Of Lurindor.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Failed Suleiman Revolution.md",
+    "Campaigns/Kingmaker - Reborn/Lore/The Bodai Sect.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Rochefort Gazette - Zhaoren 14th, 103rd 6A.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Fall Of Iku.md",
+    "Campaigns/Kingmaker - Reborn/Lore",
+    "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+    "Campaigns/Kingmaker - Reborn (GM)/Secrets/KM-R 363 - GM.md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Armours.md",
     "Ilvryssea.md",
     "Mavericks/Characters/Sinnara Lysenthiir.md",
@@ -190,25 +199,12 @@
     "Deities/The Warden of Agony.md",
     "Deities/The Transcendant One.md",
     "Deities/The Swift Strider.md",
-    "Deities/The Sublime Trickster.md",
-    "Deities/The Ravager Beast.md",
-    "Deities/The Plaguebringer.md",
-    "Deities/The Nightsinger.md",
-    "Deities/The Maw of Torment.md",
-    "Deities/The Liege Dragon.md",
-    "Deities/The Hallowed Martyr.md",
-    "Deities/The Golden Magnate.md",
-    "Deities/The Eternal Wanderer.md",
-    "Deities/The Divine Virtuoso.md",
-    "Deities/The Cerulean Monarch.md",
-    "Deities/The Bold Fortune.md",
     "Campaigns/Kingmaker - Reborn (GM)/Secrets",
     "Legends of Celesia - Immortal Arts/The Ascendent Realm/Ascendent Talents/The Warlord",
     "Legends of Celesia - Immortal Arts/The Ascendent Realm/Ascendent Talents/The Immortal",
     "Legends of Celesia - Immortal Arts/The Ascendent Realm/Ascendent Talents/The Archmage",
     "Legends of Celesia - Immortal Arts/The Ascendent Realm/Ascendent Talents",
     "Legends of Celesia - Immortal Arts/The Arts/Mystic Arts",
-    "Legends of Celesia - Immortal Arts/The Arts/Martial Arts",
-    "Legends of Celesia - Immortal Arts/Mystic Items/Scrolls"
+    "Legends of Celesia - Immortal Arts/The Arts/Martial Arts"
   ]
 }
