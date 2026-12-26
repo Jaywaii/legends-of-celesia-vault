@@ -30,4 +30,8 @@ Acteon rushed over to them. "My ladies! You have arrived just in time."
 
 "And we will join you, Consul Arina," a woman's voice interrupted Acteon before he could respond. From another Doorway came a centaur woman. Behind here was a hundred heavily armed centaurs.
 
-"Your aid will be most welcome, Lady Iolanthe," Arina said. 
+"Your aid will be most welcome, Lady Iolanthe," Arina said. "Prateria welcomes the aid of the Thunderhooves."
+
+"All in repayment for the aid you gave us," Iolanthe replied. In her tongue, she commanded her company to run down those zombies in the streets.
+
+Arina then leaped high in the sky and over the palace's walls, while Rishoi turned into bright light that streaked out. Their retinue followed in less 
