@@ -38,4 +38,4 @@ Arina then leaped high in the sky and over the palace's walls, while Rishoi turn
 
 "If the bosses are here, why do you need us?" a familiar voice complained behind him.
 
-Acteon turned around to see Bekka and 
+Acteon turned around to see Bekka and Torro approaching him, with Dante trailing behind them, still half-dressed and looking surly. Naturally, he was the source of the whining. 
