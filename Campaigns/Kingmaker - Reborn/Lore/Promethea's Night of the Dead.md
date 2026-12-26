@@ -38,4 +38,8 @@ Arina then leaped high in the sky and over the palace's walls, while Rishoi turn
 
 "If the bosses are here, why do you need us?" a familiar voice complained behind him.
 
-Acteon turned around to see Bekka and Torro approaching him, with Dante trailing behind them, still half-dressed and looking surly. Naturally, he was the source of the whining. 
+Acteon turned around to see Bekka and Torro approaching him, with Dante trailing behind them, still half-dressed and looking surly. Naturally, he was the source of the whining.
+
+"We still have a job to do, you can go back to your whores after we're done," Acteon flatly told him.
+
+"Hey, you can impress them of your heroics tonight," Bekka smirked, then slapped his half-bare ass to get him to speed up. Torro next to her simply looked ready to bash some heads in.
