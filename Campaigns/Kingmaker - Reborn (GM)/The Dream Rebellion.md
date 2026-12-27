@@ -1,0 +1,1 @@
+Lurindor leaders already suspect Châteaufoy plotting rebellion. Châteaufoy have been building up the resource and personnel base to reclaim more lucklyn autonomy from Lurindor trade houses. The strongest is in Rochefort Demesne, but they are also started seeding agents in the trade domains traditionally part of Valderêve.
