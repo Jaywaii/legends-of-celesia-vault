@@ -29,10 +29,30 @@
               "state": {
                 "file": "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "The Wolfshold Withering"
+            }
+          },
+          {
+            "id": "73208fb79b5762a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Promethea's Night of the Dead"
             }
           },
           {
@@ -60,7 +80,10 @@
               "state": {
                 "file": "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "PCs"
@@ -320,7 +343,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
+                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -365,13 +388,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "842aebbd80c6c415",
+  "active": "73208fb79b5762a8",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
-    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
-    "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
-    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
     "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+    "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
+    "Carpathos.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
     "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
@@ -393,7 +417,6 @@
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Steel.md",
     "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn - GM.md",
     "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn (GM).md",
-    "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties/Conductive (Property).md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials",
     "Mavericks/sede7YrsH",

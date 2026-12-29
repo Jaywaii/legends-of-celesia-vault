@@ -2,9 +2,7 @@
 category: "[[Kingmaker - Reborn (GM)]]"
 ---
 
-# The Wolfshold Withering
-
-Carpathos
+- [[Carpathos|Carpathos]]
 
 # Prelude
 

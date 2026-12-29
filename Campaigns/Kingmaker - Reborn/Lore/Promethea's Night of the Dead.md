@@ -46,4 +46,13 @@ Acteon turned around to see Bekka and Torro approaching him, with Dante trailing
 
 The rest of the Guard, at least those stationed at the palace, soon joined them. Acteon sent runners to the other Guard stations throughout the city to pass on their leaders' orders. Once they were assembled, Acteon led them out into the streets.
 
-And they immediately stopped at the sight before them. Even surly Dante had a look of horror on his face.
+And they immediately stopped at the sight before them. Even surly Dante had a look of horror on his face. Rotting corpses littered the streets, and many were still moving, shambling after the living to add to their ranks. The defenders did not know which were more horrific: the zombies that could still be recognized as humans, lucklyn, and elves, or the more monstrous cyclops and centaur undead. 
+
+Each of the former Stag bandits had a similar thought, that perhaps longed for their days of simply banditry. But before Acteon was a bandit, he was a knight, and his service under Davona had renewed his sense of duty. 
+
+He gave each of his companions, and the Guardsmen behind them, a serious and commanding look. 
+
+"Let's get to work."
+
+* * * * *
+
