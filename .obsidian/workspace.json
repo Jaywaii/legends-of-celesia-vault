@@ -43,7 +43,10 @@
               "state": {
                 "file": "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "The Dream Rebellion"
