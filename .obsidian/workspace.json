@@ -222,7 +222,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -390,11 +390,11 @@
   },
   "active": "73208fb79b5762a8",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
-    "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
     "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
-    "Carpathos.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
+    "Carpathos.md",
     "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
