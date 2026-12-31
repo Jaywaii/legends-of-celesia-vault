@@ -222,7 +222,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -363,7 +363,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
+                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -408,14 +408,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "313a6e94574d9d24",
+  "active": "73208fb79b5762a8",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
-    "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
-    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
-    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
-    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+    "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
+    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
     "Carpathos.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
