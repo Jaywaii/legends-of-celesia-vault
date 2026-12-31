@@ -97,10 +97,30 @@
               "state": {
                 "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Notes on Locations & NPCs"
+            }
+          },
+          {
+            "id": "313a6e94574d9d24",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Army Combat"
             }
           },
           {
@@ -202,7 +222,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -236,8 +256,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "salden",
-                "matchingCase": false,
+                "query": "Mass Combat",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -343,7 +363,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+                "file": "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -388,14 +408,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "73208fb79b5762a8",
+  "active": "313a6e94574d9d24",
   "lastOpenFiles": [
+    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
+    "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
     "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
-    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
     "Carpathos.md",
-    "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
     "Campaigns/Kingmaker - Reborn/Lore/The Protean Guard.md",
@@ -416,7 +437,6 @@
     "Ilvryssea.md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Steel.md",
     "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn - GM.md",
-    "Campaigns/Kingmaker - Reborn (GM)/Kingmaker - Reborn (GM).md",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials/Properties",
     "Legends of Celesia - Immortal Arts/Goods & Services/Materials",
     "Mavericks/sede7YrsH",

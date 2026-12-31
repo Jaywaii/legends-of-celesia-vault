@@ -2,8 +2,6 @@
 category: "[[Beyond the Adventure]]"
 ---
 
-# Army Combat
-
 # Units
 
 Units are the components of an army. Each unit is composed of soldiers of the same lineage traits, the same talents, and the same level.
