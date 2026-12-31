@@ -58,5 +58,6 @@ He gave each of his companions, and the Guardsmen behind them, a serious and com
 
 * * * * *
 
-The fight against the raining dead was pure chaos. Promethea was home to a little over forty-one thousand living souls, but though nearly all were the personal followers of members of the Evergreen Company and trained in various martial and mystic arts, they were never formally  trained to fight within an organized command structure. Even Davona's Guard led by Acteon was not organized into effective combat units, being mainly volunteers to help the Praetor's goals in protecting the people.
+The fight against the raining dead was pure chaos. Promethea was home to a little over forty-one thousand living souls, but though nearly all were the personal followers of members of the Evergreen Company and trained in various martial and mystic arts, they were never formally  trained to fight within an organized command structure. Even Davona's Guard led by Acteon was not organized into effective combat units, being mainly volunteers to help the Praetor's goals in protecting the people. That being said, the Praterians were not helpless prey.
 
+Rallying around the one hundred Protean Guard constructs, individuals with the necessary skills teamed up together into small parties to defend themselves and others from the undead and blighted fey.
