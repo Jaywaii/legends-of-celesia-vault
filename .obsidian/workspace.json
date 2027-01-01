@@ -222,7 +222,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -363,7 +363,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+                "file": "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -408,10 +408,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "73208fb79b5762a8",
+  "active": "97ed0a150678d32f",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
     "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
     "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
