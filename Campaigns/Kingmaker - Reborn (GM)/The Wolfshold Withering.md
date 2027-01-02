@@ -695,6 +695,6 @@ For each negative mythic tier a creature has, it takes a cumulative –1 penalty
 - Vorakios is killed, his corpses disintegrates into ash that is swirled up into the dungeon's core.
 - The Core pulses and black vine grow and wrap around it.
 - Any attempt to attack with physical or magical attacks results in the Fairy Grave unleashing a backlash.
-- Autumn leaves of red and gold float in from space, 
+- Autumn leaves of red and gold float in from space, the swirl together to form a statuesque
 
 #### If they refuse Elyssria's aid
