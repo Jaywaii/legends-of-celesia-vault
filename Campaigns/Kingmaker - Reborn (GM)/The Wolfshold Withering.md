@@ -695,6 +695,7 @@ For each negative mythic tier a creature has, it takes a cumulative –1 penalty
 - Vorakios is killed, his corpses disintegrates into ash that is swirled up into the dungeon's core.
 - The Core pulses and black vine grow and wrap around it.
 - Any attempt to attack with physical or magical attacks results in the Fairy Grave unleashing a backlash.
-- Autumn leaves of red and gold float in from space, they swirl together to form a statuesque fairy woman 
+- Autumn leaves of red and gold float in from space, they swirl together to form a statuesque fairy woman of alabaster skin, flowing crimson hair, with those same autumn leaves form an elegant gown around her. Dragomor and Lonàn have a vague sentiment of familiarity at the sight of her but cannot place it, but the Evergreen Company recognize her: Nyphadora, Emissary of Elyssria.
+- "Congratulations on defeating this dark scourge, albeit as temporary this victory is," she says to them as as her greeting with a polite bow. "Thanks to the Seer of Souls' currently disabled state and the fey nature of the Fairy Grave, I am able to manifest before you on our Queen's behalf."
 
 #### If they refuse Elyssria's aid
