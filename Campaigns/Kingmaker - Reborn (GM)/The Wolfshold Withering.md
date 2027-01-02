@@ -693,5 +693,6 @@ For each negative mythic tier a creature has, it takes a cumulative –1 penalty
 # Vorakios Defeated
 #### The Offer
 - Vorakios is killed, his corpses disintegrates into ash that is swirled up into the dungeon's core.
+- The Core pulses
 
 #### If they refuse Elyssria's aid
