@@ -697,6 +697,6 @@ For each negative mythic tier a creature has, it takes a cumulative –1 penalty
 - Any attempt to attack with physical or magical attacks results in the Fairy Grave unleashing a backlash.
 - Autumn leaves of red and gold float in from space, they swirl together to form a statuesque fairy woman of alabaster skin, flowing crimson hair, with those same autumn leaves form an elegant gown around her. Dragomor and Lonàn have a vague sentiment of familiarity at the sight of her but cannot place it, but the Evergreen Company recognize her: Nyphadora, Emissary of Elyssria.
 - "Congratulations on defeating this dark scourge, albeit as temporary this victory is," she says to them as as her greeting with a polite bow. "Thanks to the Seer of Souls' currently disabled state and the fey nature of the Fairy Grave, I am able to manifest before you on our Queen's behalf."
-- Nyphadora explains that normally, destroying the the core will end the dungeon's existence, letting it merge with the prime material plane. However, Vorakios' vile 
+- Nyphadora explains that normally, destroying the the core will end the dungeon's existence, letting it merge with the prime material plane. However, Vorakios had warped its natural state into becoming his soul vessel, altering it beyond what should be possible. However, our Lady has long since held an interest in the Fairy Grave, wishing to undo Vorakios' perversion and restore it as part of Faerie once more.
 
 #### If they refuse Elyssria's aid
