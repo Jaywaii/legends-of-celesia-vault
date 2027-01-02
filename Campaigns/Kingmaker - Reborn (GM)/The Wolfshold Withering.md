@@ -691,6 +691,7 @@ Large undead
 For each negative mythic tier a creature has, it takes a cumulative –1 penalty on all ability checks, attack rolls, combat maneuver checks, Combat Maneuver Defense, saving throws, and skill checks. Lose either 1 mythic path ability and 1 mythic feat, or 2 mythic path abilities (your choice). Current and total mythic power is reduced by 2. You are considered 1 mythic tier lower for all mythic tier dependent variables. If your negate mythic tiers equal your total mythic tier, additional negative mythic tiers are instead negative levels.
 
 # Vorakios Defeated
-
+#### The Offer
+- Vorakios is killed, his corpses disintegrates into ash that is swirled up into the dungeon's core.
 
 #### If they refuse Elyssria's aid
