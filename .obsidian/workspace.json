@@ -222,7 +222,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -363,7 +363,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+                "file": "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -408,14 +408,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "97ed0a150678d32f",
+  "active": "81a54c1a3705013e",
   "lastOpenFiles": [
-    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
-    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
     "Campaigns/Kingmaker - Reborn/PCs/PCs.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
+    "Campaigns/Kingmaker - Reborn (GM)/The Wolfshold Withering.md",
+    "Campaigns/Kingmaker - Reborn/Lore/Promethea's Night of the Dead.md",
     "Legends of Celesia - Immortal Arts/Beyond the Adventure/Army Combat.md",
     "Campaigns/Kingmaker - Reborn/Notes/Notes on Locations & NPCs.md",
-    "Campaigns/Kingmaker - Reborn (GM)/The Dream Rebellion.md",
     "Carpathos.md",
     "Campaigns/Kingmaker - Reborn/KM-R Sessions/KM-R 363.md",
     "Campaigns/Kingmaker - Reborn (GM)/Dramatis Personae - KM-R/Dramatis Personae - KM-R.md",
